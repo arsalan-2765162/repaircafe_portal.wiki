@@ -1,1 +1,24 @@
 # Team Organisation
+
+## Team Members
+
+### Arsalan Haidar
+- **Email**: 2765162h@student.gla.ac.uk
+
+### Gabriel de Leon
+- **Email**: 2840568d@student.gla.ac.uk
+
+### Joe Weir
+- **Email**: 2770814w@student.gla.ac.uk
+
+### John Martin
+- **Email**: 2799832m@student.gla.ac.uk
+
+### Laurie Shinn
+- **Email**: 2559927s@student.gla.ac.uk
+
+### Thomas Collins
+- **Email**: 2735035c@student.gla.ac.uk
+
+
+
