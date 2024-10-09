@@ -21,4 +21,10 @@
 - **Email**: 2735035c@student.gla.ac.uk
 
 
+## Team Coaches
 
+### Mojahed Al Rushadi
+- **Email**: 2794899a@student.gla.ac.uk
+
+### Ruari O'Hara 
+- **Email**: 2666047o@student.gla.ac.uk
