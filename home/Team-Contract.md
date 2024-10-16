@@ -11,3 +11,7 @@
   - _Do not take more than what you can realistically handle and always share any issues with workload or pain points to the team_
 
 - Respect every person on the team - there should be no discrimination based off of any race, sexuality, gender, disability etc...
+
+- Have fun !!
+
+![roblox-dance](uploads/47c36e2d132de44e270142f19db7864e/roblox-dance.gif)
