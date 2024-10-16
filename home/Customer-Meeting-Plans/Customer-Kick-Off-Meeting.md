@@ -11,5 +11,3 @@
 * [ ] Do we need to account for different aspect ratios like mobile devices?
 * [ ] What's your main clientele? And are there particular accessibility requirements needed?
 * [ ] Who will maintain the system? Should it be designed to be easily understood by a future developer? Any intent of future expansion?
-* [ ] Do you have coffee and cakes?
-* [ ] 
