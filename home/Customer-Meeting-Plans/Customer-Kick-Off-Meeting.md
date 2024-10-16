@@ -2,8 +2,8 @@
 
 * [ ] What is the minimal viable product? - What is most irritating about your current setup
 * [ ] Who will be our point of contact for the project?
-* [ ] Would they like access to gitlab?
-* [ ] We'll need admin access to the wordpress site and access to the hosting
+* [ ] Would they like access to GitLab?
+* [ ] We'll need admin access to the WordPress site and access to the hosting
 * [ ] Can we get a copy of the google sheet as a reference?
 * [ ] We'll notify a week in advance for sprint meetings location and time
 * [ ] Ask what their GDPR stance is re spreadsheet
