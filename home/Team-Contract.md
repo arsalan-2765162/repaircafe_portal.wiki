@@ -1,2 +1,4 @@
-# team contract
+# House Rules & Team Ethos
+
+
 
