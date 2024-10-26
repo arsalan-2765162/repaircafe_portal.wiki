@@ -1,15 +1,30 @@
-**Main Questions To ask**
+## **Main Questions To ask**
 
 * [x] What is the minimal viable product? - What is most irritating about your current setup
 * [x] Who will be our point of contact for the project?
 * [x] Would they like access to GitLab?
 * [x] We'll need admin access to the WordPress site and access to the hosting
 * [x] Can we get a copy of the google sheet as a reference?
-* [ ] We'll notify a week in advance for sprint meetings location and time
+* [x] We'll notify a week in advance for sprint meetings location and time
 * [x] Ask what their GDPR stance is re spreadsheet
 * [x] Who designed the site and do you know any of the tools they used? If you're still in contact a meeting with them could prove fruitful
 * [x] Do we need to account for different aspect ratios like mobile devices?
 * [x] What's your main clientele? And are there particular accessibility requirements needed?
 * [x] Who will maintain the system? Should it be designed to be easily understood by a future developer? Any intent of future expansion?
 
-\## kick off meeting notes - collated 
+## Kick Off Meeting Notes - Collated
+
+**The bullet points below are in no specific order and are a general collation of notes taken by all team members during the kick off meeting.**
+
+#### Current Process
+
+* When visitors check in their details are taken: a phone number or email, first half of postcode, name, item and the issue with the item
+* Visitors go to sit down after being checked in and wait until their item is taken for repair; can take up to 45 minutes currently
+* There's one google sheets for check in and check out as of now
+* The set of volunteers and repairers are mostly consistent; aside from the core group they can have one off volunteers and repairers come to help on a month to month basis
+* Only one item per person can be fixed per event
+* The current Repair Cafe Glasgow website is a Wordpress website hosted on GoDaddy.com
+* The event runs in a 3 hour window from 12pm once a month on the last Saturday of every month in Clyde Community Hall
+* They also sometimes run pop up events in other places for accessibility
+
+**Requested system functions are under the "MVP" page!**
