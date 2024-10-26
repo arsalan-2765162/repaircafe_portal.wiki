@@ -11,3 +11,5 @@
 * [x] Do we need to account for different aspect ratios like mobile devices?
 * [x] What's your main clientele? And are there particular accessibility requirements needed?
 * [x] Who will maintain the system? Should it be designed to be easily understood by a future developer? Any intent of future expansion?
+
+\## kick off meeting notes - collated 
