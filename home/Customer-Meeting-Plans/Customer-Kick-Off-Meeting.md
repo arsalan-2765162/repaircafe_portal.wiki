@@ -28,3 +28,14 @@
 * They also sometimes run pop up events in other places for accessibility
 
 **Requested system functions are under the "MVP" page!**
+
+#### General System Walk-through
+
+**Visitors...**
+
+* Arrive at the repair cafe event check in desk with their broken item and navigate to the page that lets them join the queue of repairs
+* They will fill out personal details on this form as well as consent that they have read the house rules and that they are aware they may have a picture of their fixed item taken and posted on their social media
+* Once their repair request has been accepted they will move to the waiting area with their item
+* A repairer will accept their job on their end and the visitor will receive a notification where they can then navigate their way to the repairer 
+* The repairer will fix the item and let the visitor know via the web app; if the item is electrical and requires PAT testing they will receive a "Go to PAT testing station" notification otherwise they will receive an "Item repaired; please collect" notification
+* If the item requires PAT testing th
