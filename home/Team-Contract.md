@@ -11,11 +11,11 @@
 
 ## Tick to acknowledge here...
 
-- [x] &nbsp; @2765162h
-- [x] &nbsp; @2770814w
-- [ ] &nbsp; @2799832m
-- [x] &nbsp; @2840568d
-- [x] &nbsp; @2735035c
-- [x] &nbsp; @2559927s
+- [x]   @2765162h
+- [x]   @2770814w
+- [x]   @2799832m
+- [x]   @2840568d
+- [x]   @2735035c
+- [x]   @2559927s
 
 ![roblox-dance](uploads/47c36e2d132de44e270142f19db7864e/roblox-dance.gif)
