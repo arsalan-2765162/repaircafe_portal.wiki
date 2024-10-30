@@ -29,6 +29,7 @@
 
 * Data visualisation of the data collected from check in and out form via some graphical data representations
 * Visualisation on the repairer end showing which repairers are busy with the ticket they are busy with
+* Alternative language integration to allow visitors to access the web app in their most native language
 
 #### Would be nice to have:
 
