@@ -11,3 +11,5 @@
 ## Event site visits:
 
 #### October event visit...
+
+[October Event Visit](https://stgit.dcs.gla.ac.uk/team-project-h/2024/sh28/sh28-main/-/wikis/home/Customer-Meeting-Plans/October-Event-Visit)
