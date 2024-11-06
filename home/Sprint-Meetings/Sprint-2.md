@@ -19,6 +19,18 @@ The meeting seemed to go well however two big things we need to consider for nex
 * We need to start including weekly standups (each member discusses what they did, what they will do and any roadblocks they had)
 * We need to be more involved on the gitlab (assigning more relevant issues with labels identifying the area of the issue)
 * Keep doing meeting reflections and summaries and logging them on the gitlab
-* Any research that gets made on how to construct things using django we add as an extra page to the wiki so all members have a consistent knowledge reference point 
+* Any research that gets made on how to construct things using django we add as an extra page to the wiki so all members have a consistent knowledge reference point
 * Every time you read a post on the main teams thread, if you have nothing else to comment please leave a reaction to acknowledge you have read it
 * For the next sprint meeting we must meet up a few days in advance and do a full rehearsal with all team members looped in so anything can pick up a part if someone can't make it to the meeting (next rehearsal meeting should be on Monday the 2nd of december)
+
+## Post Sprint Formative Team Assessment
+
+| Name | Arsalan | Gabriel | Joe | John | Laurie | Thomas |
+|------|---------|---------|-----|------|--------|--------|
+| Arsalan | x |  |  |  |  |  |
+| Gabriel |  | x |  |  |  |  |
+| Joe |  |  | x |  |  |  |
+| John |  |  |  | x |  |  |
+| Laurie |  |  |  |  | x |  |
+| Thomas |  |  |  |  |  | x |
+
