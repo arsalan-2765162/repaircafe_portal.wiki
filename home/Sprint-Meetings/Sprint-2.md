@@ -34,3 +34,10 @@ The meeting seemed to go well however two big things we need to consider for nex
 | Laurie | 9 | 10 | 9 | 10 | x | 7 |
 | Thomas | 13 | 10 | 11 | 10 | 11 | x |
 
+## notes from meeting
+some of the options of the dropdown can be combined
+Eva suggested there could be an option for fixed or not fixed, then only see the dropdown if not fixed.
+
+She liked that we used their colours
+
+Statistics should have an option to filter by time
