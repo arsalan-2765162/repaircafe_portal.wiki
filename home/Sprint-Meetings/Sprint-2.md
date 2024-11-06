@@ -27,10 +27,10 @@ The meeting seemed to go well however two big things we need to consider for nex
 
 | Name | Arsalan | Gabriel | Joe | John | Laurie | Thomas |
 |------|---------|---------|-----|------|--------|--------|
-| Arsalan | x |  |  | 15 |  |  |
-| Gabriel |  | x |  | 10 |  |  |
-| Joe |  |  | x | 15 | |  |
-| John |  |  |  | x |  |  |
-| Laurie |  |  |  | 10 | x |  |
-| Thomas |  |  |  | 10 |  | x |
+| Arsalan | x | 15 | 20 |  |  |  |
+| Gabriel |  | x | 11 |  |  |  |
+| Joe |  | 15 | x |  |  |  |
+| John |  | 10 | 9 | x |  |  |
+| Laurie |  | 10 | 9 |  | x |  |
+| Thomas |  | 10 | 11 |  |  | x |
 
