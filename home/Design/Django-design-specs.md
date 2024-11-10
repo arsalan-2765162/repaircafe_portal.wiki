@@ -9,6 +9,7 @@ Help Setting up Django: [WAD2-Lab-Weeks1-5.pdf](https://moodle.gla.ac.uk/pluginf
 Ticket
 
 * Repair Number
+* Item Name
 * Position In Queue
 * Category of Ticket
 * Repairer Name
