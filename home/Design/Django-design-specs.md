@@ -1,15 +1,17 @@
 Python Version To Use - 3.9
 
-Tango with Django textbook pdf: [WAD2-Lab-Weeks1-5.pdf](https://moodle.gla.ac.uk/pluginfile.php/7897469/mod_resource/content/1/WAD2-Lab-Weeks1-5.pdf)
+Tango with Django textbook pdf: [Tango With Django 2](https://moodle.gla.ac.uk/pluginfile.php/6845304/mod_resource/content/1/twd-uog-lib-2021-01-07.pdf)
+
+Help Setting up Django: [WAD2-Lab-Weeks1-5.pdf](https://moodle.gla.ac.uk/pluginfile.php/7897469/mod_resource/content/1/WAD2-Lab-Weeks1-5.pdf)
 
 **Models**
 
 Ticket
 
-* Repair Number 
-* Position In Queue 
-* Category of Ticket 
-* Repairer Name 
+* Repair Number
+* Position In Queue
+* Category of Ticket
+* Repairer Name
 
 Queue
 
