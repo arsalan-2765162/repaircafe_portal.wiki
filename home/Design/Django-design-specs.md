@@ -8,4 +8,4 @@ Help Setting up Django: [WAD2-Lab-Weeks1-5.pdf](https://moodle.gla.ac.uk/pluginf
 
 **Models**
 
-![RepairCafeER.drawio.png](uploads/3f53478b11d8acdfd21eb92353e1dc77/RepairCafeER.drawio.png)
+![RepairCafeER.drawio (1).png](uploads/eac8ee09836bae262c208f0c194c230a/RepairCafeER.drawio__1_.png)
