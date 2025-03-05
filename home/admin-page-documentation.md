@@ -1,3 +1,4 @@
+
 ---
 
 ## SuccessRateCategoriesModule
@@ -13,7 +14,7 @@ A dashboard module for displaying repair success rates by categories in the Djan
 | `init_with_context` | Method | Configures the module data with the request context. |
 | `_compose_date_message` | Private Method | Formats the message showing the date range for displayed data. |
 | `_calculate_success_by_category` | Private Method | Calculates success rates for repairs by categories within the specified date range. |
-| `is_empty` | Method | Always returns False to ensure the module is displayed. | template | Attribute | specifies what template the module should use
+| `is_empty` | Method | Always returns False to ensure the module is displayed. |
 
 ### Example Usage
 ```python
@@ -67,4 +68,3 @@ dashboard.init_with_context(request_context)
 ```
 
 ---
-
