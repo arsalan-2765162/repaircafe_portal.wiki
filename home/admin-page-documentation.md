@@ -1,4 +1,4 @@
----
+
 
 ## SuccessRateCategoriesModule
 
@@ -59,5 +59,5 @@ dashboard = CustomIndexDashboard()
 dashboard.init_with_context(request_context)
 ```
 
----
+
 
