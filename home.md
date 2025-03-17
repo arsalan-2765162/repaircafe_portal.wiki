@@ -16,7 +16,7 @@ This Wiki is your comprehensive resource for all project-related documentation, 
   - [Customer Meeting Plans](home/meeting-notes/Customer-Meeting-Plans)
 - **[📚 Documentation](home/documentation)**
   - [Admin Page Documentation](home/documentation/admin-page-documentation)
-    - [Other Stats Module](home/documentation/admin-page-documentation/other-stats-module)
+    - [Other Stats Module template ](home/documentation/admin-page-documentation/other-stats-module)
     - [Success Categories Template](home/documentation/admin-page-documentation/success-categories-template)
     - [Ticket Status Module Template](home/documentation/admin-page-documentation/ticket-status-module-template)
 - **[🗣️ Team Stand-Ups](home/Team-Stand-Ups)**
