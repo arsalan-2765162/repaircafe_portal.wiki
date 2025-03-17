@@ -1,3 +1,6 @@
+---
+title: 'other stats module template '
+---
 
 ## Template Documentation: Other Statistics Dashboard Module
 
