@@ -22,6 +22,9 @@ This Wiki is your comprehensive resource for all project-related documentation, 
   - [Volunteer Documentation](home/documentation/Volunteer-Documentation)
     - [Check in Queue](home/documentation/Volunteer-Documentation/Check-In-Queue)
     - [Check out Queue](home/documentation/Volunteer-Documentation/Checkout-Queue)
+  - [Repairer Documentation](home/documentation/Repairer-Documentation)
+    - [Repair Queue page](home/documentation/Repairer-Documentation/Repairer-Queue-page)
+    - [Repairer workflow overview](home/documentation/Repairer-Documentation/Repairer-workflow-overview)
 - **[🗣️ Team Stand-Ups](home/Team-Stand-Ups)**
   - [6th November](home/Team-Stand-Ups/6th-November)
   - [13th November](home/Team-Stand-Ups/13th-November)
