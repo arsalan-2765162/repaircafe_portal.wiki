@@ -3,6 +3,7 @@ title: Check-in Form
 ---
 
 
+
 ### Overview
 The check-in form is where visitors enter their details and that of their item to be repaired after they log in.
 
@@ -42,7 +43,7 @@ The code below then:
 - Checks for errors after form submission. Asks the visitor to correct the errors until they submit a valid 
   form
 
-- Loads the form with each field in paragraphs. The complete form can be found in `forms.py` as 
+- Loads the form with each field as a paragraph. The complete form can be found in `forms.py` as 
   `CheckinForm`.
 
 
