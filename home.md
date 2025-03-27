@@ -19,6 +19,8 @@ This Wiki is your comprehensive resource for all project-related documentation, 
     - [Other Stats Module template ](home/documentation/admin-page-documentation/other-stats-module)
     - [Success Categories Template](home/documentation/admin-page-documentation/success-categories-template)
     - [Ticket Status Module Template](home/documentation/admin-page-documentation/ticket-status-module-template)
+  - [Volunteer Documentation](home/documentation/Volunteer-Documentation)
+    - [Check in Queue](home/documentation/Volunteer-Documentation/Check-In-Queue)
 - **[🗣️ Team Stand-Ups](home/Team-Stand-Ups)**
   - [6th November](home/Team-Stand-Ups/6th-November)
   - [13th November](home/Team-Stand-Ups/13th-November)
