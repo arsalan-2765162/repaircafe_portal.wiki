@@ -21,7 +21,7 @@ This Wiki is your comprehensive resource for all project-related documentation, 
     - [Ticket Status Module Template](home/documentation/admin-page-documentation/ticket-status-module-template)
   - [Volunteer Documentation](home/documentation/Volunteer-Documentation)
     - [Check in Queue](home/documentation/Volunteer-Documentation/Check-In-Queue)
-    - [Check out Queue](home/documentation/Volunteer-Documentation/Check-Out-Queue)
+    - [Check out Queue](home/documentation/Volunteer-Documentation/Checkout-Queue)
 - **[🗣️ Team Stand-Ups](home/Team-Stand-Ups)**
   - [6th November](home/Team-Stand-Ups/6th-November)
   - [13th November](home/Team-Stand-Ups/13th-November)
