@@ -107,6 +107,8 @@ After the information is added to the tickets, the buttons for volunteer actions
                 {% endif %}
 ```
 
+The functionality for accepting or rejecting tickets can be found in `views.py`, as `accept_ticket` and `delete_ticket` respectively.
+
 #### JavaScript
 
 At the bottom of the template the JavaScript for changing categories, and for closing modals when either clicking the cancel button or clicking outside of the pop-ups.
