@@ -2,6 +2,7 @@
 title: Check-in Form
 ---
 
+
 ### Overview
 The check-in form is where visitors enter their details and that of their item to be repaired after they log in.
 
@@ -57,10 +58,4 @@ The code below then:
                 <button class="btn-primary" type="submit">Submit</button>
                 <button class="btn-primary demo" type="button" id="demo-autofill2">Demo Autofill</button>
             </form>
-```
-
-Finally, the JavaScript is loaded:
-
-```
-<script src="{% static 'js/autofillCheckin.js' %}" defer></script>
 ```
