@@ -1,6 +1,7 @@
 ---
-title: home/documentation/Volunteer-Documentation/Check-in Page
+title: Check-in Queue
 ---
+
 ### Overview 
 The Check-in Queue allows volunteers to manually accept or deny repair tickets submitted by visitors via the check-in form. It also allows volunteers to filter those repair tickets by category (Electrical Mains, Ceramics, etc.), and to change the category of the repair.
 
