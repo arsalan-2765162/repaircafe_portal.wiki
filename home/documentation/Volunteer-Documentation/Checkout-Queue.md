@@ -20,3 +20,13 @@ queue = Queue.objects.get(name="Checkout Queue")
 ```
 
 
+The functionality for checking out the ticket can be seen in `Ticket.checkout` in `models.py`, which is called when the checkout button is pressed:
+```
+def checkout(self):
+        if self.repairStatus == 'COMPLETED' or 'INCOMPLETE':
+            self.isCheckedOut = True
+            self.save()
+            self.decrement_positions(self.queue, self.position)
+        else:
+            raise ValueError("Ticket cannot be checked out as it is not complete or incomplete.")
+```
