@@ -18,7 +18,7 @@
 - **View**: `repairer_login`
 - **Template**: `repairer_login.html`
 
-After entering the password, repairers can select one of the repairer profiles to log in as. Each repairer profile has a name and image, by default there exists a guest repairer that repairers can also log in as. 
+After entering the password, repairers can select one of the repairer profiles to log in as. Each repairer profile has a name and image, by default there exists a guest repairer that repairers can also log in as.
 
 The following code displays each repairer
 
@@ -48,9 +48,9 @@ The following code displays each repairer
 
 Once logged in, repairers will be directed to the **Repairer Queue** where they can view all items to be repaired.
 
-Documentation for the Repair Queue can be found here: [Repair Queue page](home/documentation/Repairer-Documentation/Repair Queue page)
+Detailed Documentation for the Repair Queue can be found here: [Repair Queue page](home/documentation/Repairer-Documentation/Repair%20Queue%20page)
 
-## 4. **Filter Items**
+##### **Filter Items**
 
 - At the top of the page, there’s a **filter** to organize items by:
   - **Repair status**
@@ -61,7 +61,7 @@ Documentation for the Repair Queue can be found here: [Repair Queue page](home/d
   - Items that have been waiting for less than 15 minutes: Orange
 - To view items that need PAT testing, use the "Needs PAT tested" filter.
 
-## 5. **Accept Repair Item**
+##### **Accept Repair Item**
 
 - To repair an item, click on the **"Accept Repair"** button for the item in the queue.
 - The visitor will be notified with a prompt that includes:
@@ -69,25 +69,115 @@ Documentation for the Repair Queue can be found here: [Repair Queue page](home/d
   - Your photo
   - A message to meet you.
 
-## 6. **Complete or Incomplete Item**
+## 4. **Complete or Incomplete Item**
 
 - **View**: `repair_item`
 - **Template**: `repair_item.html`
-- After repairing, mark the item as:
-  - Complete, or
-  - Incomplete with a reason for incompletion.
 
-## 7. **Provide Feedback**
+After repairing, the item can be marked as:
+
+- Complete, or
+- Incomplete with a reason for incompletion.
+
+Modal pop ups page appear on the page for the respective complete and incomplete buttons, can be seen in the following code: 
+
+```html
+        <button class="btn btn-incomplete" onclick="openIncompleteModal(
+            '{% url 'RepairCafe:complete_ticket' ticket.repairNumber %}', 
+            '{{ ticket.itemName }}', 
+            '{{ ticket.get_itemCategory_display }}', 
+            '{{ ticket.repairNumber }}',
+            '{{ ticket.itemDescription }}'
+        )">
+            Mark as Incomplete
+        </button>
+        <button class="btn btn-complete" onclick="openCompleteModal(
+            '{% url 'RepairCafe:complete_ticket' ticket.repairNumber %}', 
+            '{{ ticket.itemName }}', 
+            '{{ ticket.get_itemCategory_display }}', 
+            '{{ ticket.repairNumber }}',
+            '{{ ticket.itemDescription }}'
+        )">
+```
+
+The following code is the html for each modal. 
+
+```html
+<!-- Modal -->
+<div id="confirmationModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h1>{% if ticket.itemCategory == "ELECM" %}
+                Send Item to PAT Testing?
+            {% else %}
+                Mark Repair as Complete?
+            {% endif %}</h1>
+        <p id ="modal-item-details"></p>
+        <div class = "buttons">
+            <button  class="btn btn-reject cancel-btn">Back</button>
+            <form id="accept-form" action="" method="post">
+                {% csrf_token %}
+                <button type="submit" class="btn btn-accept">
+                    {% if ticket.itemCategory == "ELECM" %}
+                        Send to PAT
+                    {% else %}
+                        Complete
+                    {% endif %} 
+                </button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<div id="incompleteModal" class="modal">
+    <div class="modal-content2">
+        <span class="close">&times;</span>
+        <h1>Mark Repair as Incomplete?</h1>
+        <form action="{% url 'RepairCafe:mark_incomplete_ticket' ticket.repairNumber %}" method="post">
+            <div class="inc-form">
+                {% csrf_token %}
+                {% for radio in incompleteForm.incompleteReason %}
+                    {{ radio.tag }}
+                    <label for="{{ radio.id_for_label }}">
+                        <li>{{ radio.choice_label }}</li>
+                    </label>
+                {% endfor %}
+            </div>
+        <div class = "buttons">
+            <button type="button" class="btn btn-reject cancel-btn">Back</button>
+            <button type="submit" class="btn btn-accept">Submit</button>
+        </form>
+        </div>
+    </div>
+</div>
+```
+
+The java script for the modals is linked at the bottom of the page 
+
+```html
+<script src="{% static 'js/modal.js' %}" defer></script>
+```
+
+## 5. **Provide Feedback**
 
 - **View**: `ticket_feedback`
 - **Template**: `ticket_feedback.html`
-- Once the item is marked as complete or incomplete, the repairer will be prompted to **provide feedback** on the ticket.
 
-## 8. **Redirect to Repair Queue**
+Once the item is marked as complete or incomplete, the repairer will be prompted to **provide feedback** on the ticket.
+
+In the view it queries the ticket status and gives the page the correct feedback form to complete:
+
+```python
+    FormClass = IncompleteFeedbackForm if ticket.repairStatus == 'INCOMPLETE' else CompleteFeedbackForm
+```
+
+Both forms can be found in `forms.py`as `IncompleteFeedbackForm `and `CompleteFeedbackForm`
+
+## 6. **Redirect to Repair Queue**
 
 - After feedback is given, the repairer will be redirected back to the **Repair Queue**.
 
-## 9. **Logout**
+## 7. **Logout**
 
 - **View**: `logout`
 - **Template**: `logout.html`
