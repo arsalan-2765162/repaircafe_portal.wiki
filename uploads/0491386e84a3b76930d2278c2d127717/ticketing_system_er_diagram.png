@@ -1,0 +1,34 @@
+// ER Diagram for Ticketing System
+digraph {
+	rankdir=LR size="8,5"
+	Ticket [label="Ticket
+----------
+repair_number
+item_name
+position_in_queue
+category
+repairer_id (FK)"]
+	Queue [label="Queue
+----------
+id"]
+	Repairer [label="Repairer
+----------
+first_name
+last_name"]
+	CheckInForm [label="CheckInForm
+----------
+ticket_id (FK)
+additional_fields"]
+	CheckOutForm [label="CheckOutForm
+----------
+ticket_id (FK)
+additional_fields"]
+	Volunteer [label="Volunteer
+----------
+first_name
+last_name"]
+	Repairer -> Ticket [label="1-to-many" dir=both]
+	Queue -> Ticket [label="many-to-many" dir=both]
+	Ticket -> CheckInForm [label="1-to-1" dir=both]
+	Ticket -> CheckOutForm [label="1-to-1" dir=both]
+}
