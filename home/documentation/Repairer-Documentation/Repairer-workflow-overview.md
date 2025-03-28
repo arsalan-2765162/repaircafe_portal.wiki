@@ -17,13 +17,38 @@
 
 - **View**: `repairer_login`
 - **Template**: `repairer_login.html`
-- After entering the password, repairers can log in using their name and photo.
+
+After entering the password, repairers can select one of the repairer profiles to log in as. Each repairer profile has a name and image, by default there exists a guest repairer that repairers can also log in as. 
+
+The following code displays each repairer
+
+```html
+<div class="repairers">
+    {% for r in repairers %}
+        <button class="repair-prof" onclick="selectRepairer(this, '{{ r.name }}')" type="button">
+            <div class="repair-prof-content">
+                <h2>{{ r.name }}</h2>
+                {% if r.picture %}
+                    <img src="{{ r.picture.url }}" alt="{{ r.name }}'s picture" style="width: 200px; height: auto;">
+                {% else %}
+                    <img src="{% static 'images/default.jpg' %}" alt="{{ r.name }}'s picture" style="width: 200px; height: auto;">
+                {% endif %}
+            </div>
+        </button>
+    {% empty %}
+        <p>No repairers available.</p>
+    {% endfor %}
+</div>
+```
 
 ## 3. **View Repair Queue**
 
 - **View**: `main_queue`
 - **Template**: `main_queue.html`
-- Once logged in, repairers will be directed to the **Repairer Queue** where they can view all items to be repaired.
+
+Once logged in, repairers will be directed to the **Repairer Queue** where they can view all items to be repaired.
+
+Documentation for the Repair Queue can be found here: [Repair Queue page](home/documentation/Repairer-Documentation/Repair Queue page)
 
 ## 4. **Filter Items**
 
