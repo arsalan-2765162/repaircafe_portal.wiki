@@ -1,3 +1,6 @@
+---
+title: Visitor Flow
+---
 # **Visitor Flow Documentation**
 
 ## **House Rules**
