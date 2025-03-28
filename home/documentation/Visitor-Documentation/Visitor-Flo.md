@@ -3,6 +3,13 @@ title: Visitor Flow
 ---
 # **Visitor Flow Documentation**
 
+- **Views**:
+  - Location: `RepairCafe/RepairCafe/views.py`
+  - Contains the views that handle the logic for visitor-related actions.
+- **Templates**:
+  - Location: `RepairCafe/templates/RepairCafe`
+  - Contains the HTML templates for the visitor pages.
+
 ## **House Rules**
 
 * View: `house_rules`
@@ -50,7 +57,7 @@ Their repair number and current position on the page is displayed.
     </div>
 ```
 
-The following script connects to a web hook and updates the visitors position in the queue in real time. 
+The following script connects to a web hook and updates the visitors position in the queue in real time.
 
 ```html
 <script>
@@ -77,7 +84,7 @@ The following script connects to a web hook and updates the visitors position in
 </script>
 ```
 
-The following script plays a chime sound and a vibration (if possible) when users first reach this page 
+The following script plays a chime sound and a vibration (if possible) when users first reach this page
 
 ```html
 <script>
@@ -97,9 +104,9 @@ The following script plays a chime sound and a vibration (if possible) when user
 * View: `repair_prompt`
 * Template: `repair_prompt.html`
 
-Once visitors item/ticket has been accepted by a repairer they will be redirected to the repairer prompt page. 
+Once visitors item/ticket has been accepted by a repairer they will be redirected to the repairer prompt page.
 
-The repairers photo and name is displayed to the visitor in the following code 
+The repairers photo and name is displayed to the visitor in the following code
 
 ```html
 <div class="repairbg">
@@ -116,7 +123,7 @@ The repairers photo and name is displayed to the visitor in the following code
     </div>  
 ```
 
-The following script plays a chime sound and a vibration (if possible) when visitors reach this page. 
+The following script plays a chime sound and a vibration (if possible) when visitors reach this page.
 
 ```html
 <script>
@@ -136,9 +143,9 @@ The following script plays a chime sound and a vibration (if possible) when visi
 * View: `wait_for_pat`
 * Template: `wait_for_pat.html`
 
-If a visitors item has the item category "Electrical Mains" they will be redirected to the wait for PAT page. 
+If a visitors item has the item category "Electrical Mains" they will be redirected to the wait for PAT page.
 
-This page notifies them that their item needs PAT testing and prompts them to make their way to the PAT testing desk 
+This page notifies them that their item needs PAT testing and prompts them to make their way to the PAT testing desk
 
 ```html
 <div class="repairbg">
@@ -159,7 +166,7 @@ This page notifies them that their item needs PAT testing and prompts them to ma
 * View: `wait_for_checkout`
 * Template: `wait_for_checkout.html`
 
-After visitors item has been repaired they (and PAT tested if needed) they will be redirected to the wait for checkout page. Their item will now be present in the checkout queue for a volunteer to checkout. 
+After visitors item has been repaired they (and PAT tested if needed) they will be redirected to the wait for checkout page. Their item will now be present in the checkout queue for a volunteer to checkout.
 
 Visitors are presented with their repair number and are prompted to bring their item to the checkout queue.
 
@@ -182,7 +189,7 @@ Visitors are presented with their repair number and are prompted to bring their 
 * View: `checkout`
 * Template: `checkout.html`
 
-Once the visitors item has been checked out of the check out queue they will be presented a checkout form to fill out. 
+Once the visitors item has been checked out of the check out queue they will be presented a checkout form to fill out.
 
 The form presented can be found in `forms.py` as `CheckoutForm`
 
@@ -212,9 +219,9 @@ The form presented can be found in `forms.py` as `CheckoutForm`
 * View: `checkout_success`
 * Template: `checkout_success.html`
 
-Once visitors have submitted the checkout form they will be presented with the checkout success page. 
+Once visitors have submitted the checkout form they will be presented with the checkout success page.
 
-A thank you message is shown and a link to the Repair Cafe website 
+A thank you message is shown and a link to the Repair Cafe website
 
 ```html
 <div class="purp-bg purple">
